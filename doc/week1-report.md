@@ -10,10 +10,10 @@
 6. `git remote add origin` 绑定GitHub远程仓库；
 7. `git push -u origin main` 上传代码
 
-![查看源代码](../img1.jpeg)
-![编译运行Hello World](../img2.jpeg)
-![git commit提交](../img3.jpeg)
-![GitHub仓库页面](../img4.jpeg)
+![查看源代码](../imgs/img1.jpeg)
+![编译运行Hello World](../imgs/img2.jpeg)
+![git commit提交](../imgs/img3.jpeg)
+![GitHub仓库页面](../imgs/img4.jpeg)
 
 ![alt text](<_cgi-bin_mmwebwx-bin_webwxgetmsgimg &MsgID=8889328752238556410&skey=@crypt_ec3c60a6_9b28045add83923b46207d92f0760181&mmweb_appid=wx_webfilehelper.jpeg>)
 
